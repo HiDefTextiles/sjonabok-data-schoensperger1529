@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "dataset": "sjonabok-data-schoensperger1529",
+  "source_url": "https://www.metmuseum.org/art/collection/search/680257",
+  "assembled_on": "2026-11-28",
+  "object": {
+    "title": "Ein new getruckt model Büchli...Page 15, recto",
+    "accessionNumber": "18.66.2(15r)",
+    "objectDate": "1529",
+    "medium": "Woodcut",
+    "dimensions": "Overall: 7 7/8 x 6 1/8 in. (20 x 15.5 cm)",
+    "creditLine": "Rogers Fund, 1918",
+    "repository": "Metropolitan Museum of Art, New York, NY",
+    "constituents": [
+      {
+        "constituentID": 89456,
+        "role": "Publisher",
+        "name": "Johann Schönsperger the Younger",
+        "constituentULAN_URL": "",
+        "constituentWikidata_URL": "",
+        "gender": ""
+      }
+    ],
+    "isPublicDomain": true
+  },
+  "overview": {
+    "catalogue_note": "title page, 45 pattern pages, 5 manuscript pages; title mentions counting threads"
+  },
+  "provenance": [],
+  "exhibition_history": [],
+  "catalogue_raisonne": [
+    {
+      "entry_as_listed": "Lotz 2e, S.K.B. 1473",
+      "source_url": "https://www.metmuseum.org/art/collection/search/680257"
+    }
+  ],
+  "references": [
+    {
+      "citation_as_listed": "Staatliche Museen zu Berlin Katalog der Ornamentstich-sammlung der Staatlichen Kunstbibliothek Berlin. Berlin and Leipzig, 1939, cat. no. 1473.",
+      "source_url": "https://www.metmuseum.org/art/collection/search/680257",
+      "title": "Katalog der Ornamentstich-sammlung der Staatlichen Kunstbibliothek Berlin",
+      "author_as_listed": "Staatliche Museen zu Berlin",
+      "links": []
+    },
+    {
+      "citation_as_listed": "Arthur Lotz Bibliographie der Modelbücher Beschreibendes Verzeichnis der Stick und Spitzenmusterbücher des 16. und 17. Jahrhunderts. Stuttgart and London, 1963, cat. no. 2e.",
+      "source_url": "https://www.metmuseum.org/art/collection/search/680257",
+      "title": "Bibliographie der Modelbücher",
+      "author_as_listed": "Arthur Lotz",
+      "links": []
+    }
+  ],
+  "linked_records": [
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/680257",
+      "role": "Museum object record",
+      "object_id": 680257
+    },
+    {
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/680257",
+      "role": "Museum object API"
+    }
+  ],
+  "access_notes": [
+    "The Met object record linked by the dataset is a sheet-level record for page 15 recto. It is not a standalone record for the complete volume."
+  ],
+  "dataset_catalogue": {
+    "code": "schoensperger1529",
+    "title": "Ein new getruckt model Büchli",
+    "author": "",
+    "publisher": "Johann Schönsperger the Younger",
+    "place": "Augsburg",
+    "country": "Germany",
+    "year": "1529",
+    "year_note": "",
+    "kind": "printed pattern book (woodcut)",
+    "holder": "The Metropolitan Museum of Art",
+    "holder_place": "New York",
+    "accession": "18.66.2",
+    "record_url": "https://www.metmuseum.org/art/collection/search/680257",
+    "rights": "Public Domain",
+    "rights_source": "The Met Open Access: Public Domain (CC0); also on archive.org (Schnsperger15291529EinNewMET)",
+    "images": "",
+    "chart_plates": "",
+    "notes": "title page, 45 pattern pages, 5 manuscript pages; title mentions counting threads",
+    "lat": "48.3705",
+    "lon": "10.8978",
+    "status": "partly digitised (62 charts)",
+    "first_edition": "1529",
+    "copied_from": "",
+    "copied_note": ""
+  },
+  "section_status": {
+    "provenance": "not_available_in_consulted_records",
+    "exhibition_history": "not_available_in_consulted_records",
+    "catalogue_raisonne": "recorded",
+    "references": "recorded"
+  }
+}
