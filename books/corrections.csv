@@ -1,121 +1,4 @@
 chart,row,col,read,proposed,orbit,agree,symmetries,status
-schoensperger1529_10_p1,18,6,1,0,4,3,mirror left/right at 41 (3.7% off); mirror top/bottom at 36 (3.5% off),applied
-schoensperger1529_10_p1,23,58,1,0,4,3,mirror left/right at 41 (3.7% off); mirror top/bottom at 36 (3.5% off),applied
-schoensperger1529_10_p1,30,48,1,0,4,3,mirror left/right at 41 (3.7% off); mirror top/bottom at 36 (3.5% off),applied
-schoensperger1529_10_p1,30,77,1,0,4,3,mirror left/right at 41 (3.7% off); mirror top/bottom at 36 (3.5% off),applied
-schoensperger1529_10_p1,31,76,1,0,4,3,mirror left/right at 41 (3.7% off); mirror top/bottom at 36 (3.5% off),applied
-schoensperger1529_10_p1,31,77,1,0,4,3,mirror left/right at 41 (3.7% off); mirror top/bottom at 36 (3.5% off),applied
-schoensperger1529_10_p1,37,77,1,0,4,3,mirror left/right at 41 (3.7% off); mirror top/bottom at 36 (3.5% off),applied
-schoensperger1529_10_p1,39,13,1,0,4,3,mirror left/right at 41 (3.7% off); mirror top/bottom at 36 (3.5% off),applied
-schoensperger1529_10_p1,40,77,1,0,4,3,mirror left/right at 41 (3.7% off); mirror top/bottom at 36 (3.5% off),applied
-schoensperger1529_10_p1,42,7,1,0,4,3,mirror left/right at 41 (3.7% off); mirror top/bottom at 36 (3.5% off),applied
-schoensperger1529_10_p1,42,10,1,0,4,3,mirror left/right at 41 (3.7% off); mirror top/bottom at 36 (3.5% off),applied
-schoensperger1529_10_p1,42,11,1,0,4,3,mirror left/right at 41 (3.7% off); mirror top/bottom at 36 (3.5% off),applied
-schoensperger1529_10_p1,43,5,1,0,4,3,mirror left/right at 41 (3.7% off); mirror top/bottom at 36 (3.5% off),applied
-schoensperger1529_10_p1,44,6,1,0,4,3,mirror left/right at 41 (3.7% off); mirror top/bottom at 36 (3.5% off),applied
-schoensperger1529_10_p1,44,77,1,0,4,3,mirror left/right at 41 (3.7% off); mirror top/bottom at 36 (3.5% off),applied
-schoensperger1529_10_p1,45,12,1,0,4,3,mirror left/right at 41 (3.7% off); mirror top/bottom at 36 (3.5% off),applied
-schoensperger1529_10_p1,45,27,1,0,4,3,mirror left/right at 41 (3.7% off); mirror top/bottom at 36 (3.5% off),applied
-schoensperger1529_10_p1,45,39,1,0,4,3,mirror left/right at 41 (3.7% off); mirror top/bottom at 36 (3.5% off),applied
-schoensperger1529_10_p1,46,77,1,0,4,3,mirror left/right at 41 (3.7% off); mirror top/bottom at 36 (3.5% off),applied
-schoensperger1529_10_p1,47,77,1,0,4,3,mirror left/right at 41 (3.7% off); mirror top/bottom at 36 (3.5% off),applied
-schoensperger1529_10_p1,50,77,1,0,4,3,mirror left/right at 41 (3.7% off); mirror top/bottom at 36 (3.5% off),applied
-schoensperger1529_10_p1,52,77,1,0,4,3,mirror left/right at 41 (3.7% off); mirror top/bottom at 36 (3.5% off),applied
-schoensperger1529_13_p1,0,0,0,1,11,10,repeat 12 (4.8% off); mirror left/right at 50 (2.1% off),review
-schoensperger1529_13_p1,0,75,0,1,10,9,repeat 12 (4.8% off); mirror left/right at 50 (2.1% off),review
-schoensperger1529_13_p1,1,4,1,0,10,9,repeat 12 (4.8% off); mirror left/right at 50 (2.1% off),review
-schoensperger1529_13_p1,1,5,1,0,10,9,repeat 12 (4.8% off); mirror left/right at 50 (2.1% off),review
-schoensperger1529_13_p1,1,6,1,0,10,9,repeat 12 (4.8% off); mirror left/right at 50 (2.1% off),review
-schoensperger1529_13_p1,1,8,0,1,6,5,repeat 12 (4.8% off); mirror left/right at 50 (2.1% off),review
-schoensperger1529_13_p1,1,75,0,1,10,9,repeat 12 (4.8% off); mirror left/right at 50 (2.1% off),review
-schoensperger1529_13_p1,2,1,1,0,12,11,repeat 12 (4.8% off); mirror left/right at 50 (2.1% off),review
-schoensperger1529_13_p1,2,3,1,0,12,11,repeat 12 (4.8% off); mirror left/right at 50 (2.1% off),review
-schoensperger1529_13_p1,2,4,1,0,10,9,repeat 12 (4.8% off); mirror left/right at 50 (2.1% off),review
-schoensperger1529_13_p1,3,0,0,1,11,10,repeat 12 (4.8% off); mirror left/right at 50 (2.1% off),review
-schoensperger1529_13_p1,3,1,1,0,12,11,repeat 12 (4.8% off); mirror left/right at 50 (2.1% off),review
-schoensperger1529_13_p1,3,3,1,0,12,11,repeat 12 (4.8% off); mirror left/right at 50 (2.1% off),review
-schoensperger1529_13_p1,4,0,0,1,11,10,repeat 12 (4.8% off); mirror left/right at 50 (2.1% off),review
-schoensperger1529_13_p1,4,7,0,1,10,9,repeat 12 (4.8% off); mirror left/right at 50 (2.1% off),review
-schoensperger1529_13_p1,4,75,0,1,10,9,repeat 12 (4.8% off); mirror left/right at 50 (2.1% off),review
-schoensperger1529_13_p1,5,0,0,1,11,10,repeat 12 (4.8% off); mirror left/right at 50 (2.1% off),review
-schoensperger1529_13_p1,5,1,1,0,12,9,repeat 12 (4.8% off); mirror left/right at 50 (2.1% off),review
-schoensperger1529_13_p1,5,3,1,0,12,9,repeat 12 (4.8% off); mirror left/right at 50 (2.1% off),review
-schoensperger1529_13_p1,5,7,1,0,10,9,repeat 12 (4.8% off); mirror left/right at 50 (2.1% off),review
-schoensperger1529_13_p1,5,9,1,0,10,9,repeat 12 (4.8% off); mirror left/right at 50 (2.1% off),review
-schoensperger1529_13_p1,5,25,1,0,10,8,repeat 12 (4.8% off); mirror left/right at 50 (2.1% off),review
-schoensperger1529_13_p1,5,75,1,0,10,8,repeat 12 (4.8% off); mirror left/right at 50 (2.1% off),review
-schoensperger1529_13_p1,6,4,1,0,10,9,repeat 12 (4.8% off); mirror left/right at 50 (2.1% off),review
-schoensperger1529_13_p1,6,75,0,1,10,9,repeat 12 (4.8% off); mirror left/right at 50 (2.1% off),review
-schoensperger1529_13_p1,7,0,0,1,11,10,repeat 12 (4.8% off); mirror left/right at 50 (2.1% off),review
-schoensperger1529_13_p1,7,75,0,1,10,9,repeat 12 (4.8% off); mirror left/right at 50 (2.1% off),review
-schoensperger1529_13_p1,8,4,1,0,10,9,repeat 12 (4.8% off); mirror left/right at 50 (2.1% off),review
-schoensperger1529_13_p1,8,75,0,1,10,9,repeat 12 (4.8% off); mirror left/right at 50 (2.1% off),review
-schoensperger1529_13_p1,9,1,1,0,12,11,repeat 12 (4.8% off); mirror left/right at 50 (2.1% off),review
-schoensperger1529_13_p1,9,3,1,0,12,11,repeat 12 (4.8% off); mirror left/right at 50 (2.1% off),review
-schoensperger1529_13_p1,10,1,1,0,12,11,repeat 12 (4.8% off); mirror left/right at 50 (2.1% off),review
-schoensperger1529_13_p1,10,2,1,0,7,6,repeat 12 (4.8% off); mirror left/right at 50 (2.1% off),review
-schoensperger1529_13_p2,0,2,1,0,10,9,repeat 16 (3.5% off); mirror left/right at 42 (2.4% off); mirror top/bottom at 9 (4.0% off),review
-schoensperger1529_13_p2,0,74,1,0,10,9,repeat 16 (3.5% off); mirror left/right at 42 (2.4% off); mirror top/bottom at 9 (4.0% off),review
-schoensperger1529_13_p2,1,2,1,0,10,9,repeat 16 (3.5% off); mirror left/right at 42 (2.4% off); mirror top/bottom at 9 (4.0% off),review
-schoensperger1529_13_p2,1,3,1,0,18,17,repeat 16 (3.5% off); mirror left/right at 42 (2.4% off); mirror top/bottom at 9 (4.0% off),review
-schoensperger1529_13_p2,2,62,1,0,16,15,repeat 16 (3.5% off); mirror left/right at 42 (2.4% off); mirror top/bottom at 9 (4.0% off),review
-schoensperger1529_13_p2,2,66,1,0,8,7,repeat 16 (3.5% off); mirror left/right at 42 (2.4% off); mirror top/bottom at 9 (4.0% off),review
-schoensperger1529_13_p2,2,75,0,1,20,18,repeat 16 (3.5% off); mirror left/right at 42 (2.4% off); mirror top/bottom at 9 (4.0% off),review
-schoensperger1529_13_p2,3,2,1,0,10,9,repeat 16 (3.5% off); mirror left/right at 42 (2.4% off); mirror top/bottom at 9 (4.0% off),review
-schoensperger1529_13_p2,3,3,1,0,18,17,repeat 16 (3.5% off); mirror left/right at 42 (2.4% off); mirror top/bottom at 9 (4.0% off),review
-schoensperger1529_13_p2,3,73,1,0,20,19,repeat 16 (3.5% off); mirror left/right at 42 (2.4% off); mirror top/bottom at 9 (4.0% off),review
-schoensperger1529_13_p2,4,2,1,0,10,9,repeat 16 (3.5% off); mirror left/right at 42 (2.4% off); mirror top/bottom at 9 (4.0% off),review
-schoensperger1529_13_p2,4,75,0,1,20,18,repeat 16 (3.5% off); mirror left/right at 42 (2.4% off); mirror top/bottom at 9 (4.0% off),review
-schoensperger1529_13_p2,5,4,1,0,18,17,repeat 16 (3.5% off); mirror left/right at 42 (2.4% off); mirror top/bottom at 9 (4.0% off),review
-schoensperger1529_13_p2,6,1,0,1,18,16,repeat 16 (3.5% off); mirror left/right at 42 (2.4% off); mirror top/bottom at 9 (4.0% off),review
-schoensperger1529_13_p2,6,2,1,0,10,9,repeat 16 (3.5% off); mirror left/right at 42 (2.4% off); mirror top/bottom at 9 (4.0% off),review
-schoensperger1529_13_p2,6,74,1,0,10,9,repeat 16 (3.5% off); mirror left/right at 42 (2.4% off); mirror top/bottom at 9 (4.0% off),review
-schoensperger1529_13_p2,7,0,0,1,18,16,repeat 16 (3.5% off); mirror left/right at 42 (2.4% off); mirror top/bottom at 9 (4.0% off),review
-schoensperger1529_13_p2,8,2,1,0,10,8,repeat 16 (3.5% off); mirror left/right at 42 (2.4% off); mirror top/bottom at 9 (4.0% off),review
-schoensperger1529_13_p2,9,1,1,0,9,8,repeat 16 (3.5% off); mirror left/right at 42 (2.4% off); mirror top/bottom at 9 (4.0% off),review
-schoensperger1529_13_p2,9,3,1,0,9,8,repeat 16 (3.5% off); mirror left/right at 42 (2.4% off); mirror top/bottom at 9 (4.0% off),review
-schoensperger1529_13_p2,9,72,1,0,8,7,repeat 16 (3.5% off); mirror left/right at 42 (2.4% off); mirror top/bottom at 9 (4.0% off),review
-schoensperger1529_13_p2,10,0,1,0,18,17,repeat 16 (3.5% off); mirror left/right at 42 (2.4% off); mirror top/bottom at 9 (4.0% off),review
-schoensperger1529_13_p2,10,2,1,0,10,8,repeat 16 (3.5% off); mirror left/right at 42 (2.4% off); mirror top/bottom at 9 (4.0% off),review
-schoensperger1529_13_p2,10,61,1,0,16,15,repeat 16 (3.5% off); mirror left/right at 42 (2.4% off); mirror top/bottom at 9 (4.0% off),review
-schoensperger1529_13_p2,11,1,1,0,18,17,repeat 16 (3.5% off); mirror left/right at 42 (2.4% off); mirror top/bottom at 9 (4.0% off),review
-schoensperger1529_13_p2,11,64,0,1,16,15,repeat 16 (3.5% off); mirror left/right at 42 (2.4% off); mirror top/bottom at 9 (4.0% off),review
-schoensperger1529_13_p2,11,73,1,0,20,19,repeat 16 (3.5% off); mirror left/right at 42 (2.4% off); mirror top/bottom at 9 (4.0% off),review
-schoensperger1529_13_p2,12,0,1,0,18,17,repeat 16 (3.5% off); mirror left/right at 42 (2.4% off); mirror top/bottom at 9 (4.0% off),review
-schoensperger1529_13_p2,12,1,0,1,18,16,repeat 16 (3.5% off); mirror left/right at 42 (2.4% off); mirror top/bottom at 9 (4.0% off),review
-schoensperger1529_13_p2,13,0,1,0,18,17,repeat 16 (3.5% off); mirror left/right at 42 (2.4% off); mirror top/bottom at 9 (4.0% off),review
-schoensperger1529_13_p2,13,71,1,0,16,15,repeat 16 (3.5% off); mirror left/right at 42 (2.4% off); mirror top/bottom at 9 (4.0% off),review
-schoensperger1529_13_p2,14,67,1,0,16,15,repeat 16 (3.5% off); mirror left/right at 42 (2.4% off); mirror top/bottom at 9 (4.0% off),review
-schoensperger1529_13_p2,14,75,0,1,20,18,repeat 16 (3.5% off); mirror left/right at 42 (2.4% off); mirror top/bottom at 9 (4.0% off),review
-schoensperger1529_13_p2,16,0,1,0,18,17,repeat 16 (3.5% off); mirror left/right at 42 (2.4% off); mirror top/bottom at 9 (4.0% off),review
-schoensperger1529_13_p2,16,1,1,0,18,17,repeat 16 (3.5% off); mirror left/right at 42 (2.4% off); mirror top/bottom at 9 (4.0% off),review
-schoensperger1529_13_p2,16,75,0,1,20,18,repeat 16 (3.5% off); mirror left/right at 42 (2.4% off); mirror top/bottom at 9 (4.0% off),review
-schoensperger1529_13_p2,17,0,1,0,18,17,repeat 16 (3.5% off); mirror left/right at 42 (2.4% off); mirror top/bottom at 9 (4.0% off),review
-schoensperger1529_13_p2,18,0,1,0,18,17,repeat 16 (3.5% off); mirror left/right at 42 (2.4% off); mirror top/bottom at 9 (4.0% off),review
-schoensperger1529_13_p2,18,1,1,0,18,17,repeat 16 (3.5% off); mirror left/right at 42 (2.4% off); mirror top/bottom at 9 (4.0% off),review
-schoensperger1529_13_p2,18,4,1,0,18,17,repeat 16 (3.5% off); mirror left/right at 42 (2.4% off); mirror top/bottom at 9 (4.0% off),review
-schoensperger1529_13_p4,1,17,1,0,3,2,repeat 24 (2.7% off),applied
-schoensperger1529_13_p4,2,0,0,1,4,3,repeat 24 (2.7% off),applied
-schoensperger1529_13_p4,4,0,0,1,4,3,repeat 24 (2.7% off),applied
-schoensperger1529_13_p4,8,0,0,1,4,3,repeat 24 (2.7% off),applied
-schoensperger1529_13_p4,9,0,0,1,4,3,repeat 24 (2.7% off),applied
-schoensperger1529_13_p4,10,0,0,1,4,3,repeat 24 (2.7% off),applied
-schoensperger1529_13_p4,12,0,0,1,4,3,repeat 24 (2.7% off),applied
-schoensperger1529_13_p4,13,0,0,1,4,3,repeat 24 (2.7% off),applied
-schoensperger1529_13_p4,14,0,0,1,4,3,repeat 24 (2.7% off),applied
-schoensperger1529_33_p2,1,0,1,0,6,5,repeat 30 (3.5% off); mirror left/right at 37 (0.8% off); mirror top/bottom at 30 (3.1% off),applied
-schoensperger1529_33_p2,2,0,0,1,6,5,repeat 30 (3.5% off); mirror left/right at 37 (0.8% off); mirror top/bottom at 30 (3.1% off),applied
-schoensperger1529_33_p2,3,0,1,0,6,5,repeat 30 (3.5% off); mirror left/right at 37 (0.8% off); mirror top/bottom at 30 (3.1% off),applied
-schoensperger1529_33_p2,8,0,0,1,6,5,repeat 30 (3.5% off); mirror left/right at 37 (0.8% off); mirror top/bottom at 30 (3.1% off),applied
-schoensperger1529_33_p2,13,11,1,0,6,5,repeat 30 (3.5% off); mirror left/right at 37 (0.8% off); mirror top/bottom at 30 (3.1% off),applied
-schoensperger1529_33_p2,14,0,0,1,6,5,repeat 30 (3.5% off); mirror left/right at 37 (0.8% off); mirror top/bottom at 30 (3.1% off),applied
-schoensperger1529_33_p2,16,0,0,1,6,5,repeat 30 (3.5% off); mirror left/right at 37 (0.8% off); mirror top/bottom at 30 (3.1% off),applied
-schoensperger1529_33_p2,22,0,0,1,12,10,repeat 30 (3.5% off); mirror left/right at 37 (0.8% off); mirror top/bottom at 30 (3.1% off),applied
-schoensperger1529_33_p2,25,0,1,0,12,11,repeat 30 (3.5% off); mirror left/right at 37 (0.8% off); mirror top/bottom at 30 (3.1% off),applied
-schoensperger1529_33_p2,28,0,0,1,12,10,repeat 30 (3.5% off); mirror left/right at 37 (0.8% off); mirror top/bottom at 30 (3.1% off),applied
-schoensperger1529_33_p2,30,0,0,1,6,5,repeat 30 (3.5% off); mirror left/right at 37 (0.8% off); mirror top/bottom at 30 (3.1% off),applied
-schoensperger1529_33_p2,32,0,0,1,12,10,repeat 30 (3.5% off); mirror left/right at 37 (0.8% off); mirror top/bottom at 30 (3.1% off),applied
-schoensperger1529_33_p2,38,0,0,1,12,10,repeat 30 (3.5% off); mirror left/right at 37 (0.8% off); mirror top/bottom at 30 (3.1% off),applied
 schoensperger1529_5_p2,0,2,1,0,8,6,repeat 20 (4.3% off); mirror left/right at 42 (3.7% off); mirror top/bottom at 5 (1.6% off),review
 schoensperger1529_5_p2,0,80,1,0,16,14,repeat 20 (4.3% off); mirror left/right at 42 (3.7% off); mirror top/bottom at 5 (1.6% off),review
 schoensperger1529_5_p2,1,69,1,0,16,15,repeat 20 (4.3% off); mirror left/right at 42 (3.7% off); mirror top/bottom at 5 (1.6% off),review
@@ -140,3 +23,250 @@ schoensperger1529_5_p2,8,81,0,1,16,12,repeat 20 (4.3% off); mirror left/right at
 schoensperger1529_5_p2,9,80,1,0,16,14,repeat 20 (4.3% off); mirror left/right at 42 (3.7% off); mirror top/bottom at 5 (1.6% off),review
 schoensperger1529_5_p2,10,2,1,0,8,6,repeat 20 (4.3% off); mirror left/right at 42 (3.7% off); mirror top/bottom at 5 (1.6% off),review
 schoensperger1529_5_p2,10,80,1,0,16,14,repeat 20 (4.3% off); mirror left/right at 42 (3.7% off); mirror top/bottom at 5 (1.6% off),review
+schoensperger1529_5_p4,0,2,1,0,10,9,repeat 8 (3.8% off); mirror left/right at 42 (2.7% off),review
+schoensperger1529_5_p4,0,80,1,0,20,19,repeat 8 (3.8% off); mirror left/right at 42 (2.7% off),review
+schoensperger1529_5_p4,1,2,1,0,10,9,repeat 8 (3.8% off); mirror left/right at 42 (2.7% off),review
+schoensperger1529_5_p4,1,80,1,0,20,19,repeat 8 (3.8% off); mirror left/right at 42 (2.7% off),review
+schoensperger1529_5_p4,2,2,1,0,10,9,repeat 8 (3.8% off); mirror left/right at 42 (2.7% off),review
+schoensperger1529_5_p4,2,79,0,1,20,19,repeat 8 (3.8% off); mirror left/right at 42 (2.7% off),review
+schoensperger1529_5_p4,2,80,1,0,20,19,repeat 8 (3.8% off); mirror left/right at 42 (2.7% off),review
+schoensperger1529_5_p4,3,0,0,1,21,20,repeat 8 (3.8% off); mirror left/right at 42 (2.7% off),review
+schoensperger1529_5_p4,3,2,1,0,10,9,repeat 8 (3.8% off); mirror left/right at 42 (2.7% off),review
+schoensperger1529_5_p4,4,2,1,0,10,9,repeat 8 (3.8% off); mirror left/right at 42 (2.7% off),review
+schoensperger1529_5_p4,4,15,0,1,20,18,repeat 8 (3.8% off); mirror left/right at 42 (2.7% off),review
+schoensperger1529_5_p4,4,79,0,1,20,18,repeat 8 (3.8% off); mirror left/right at 42 (2.7% off),review
+schoensperger1529_5_p4,4,80,1,0,20,19,repeat 8 (3.8% off); mirror left/right at 42 (2.7% off),review
+schoensperger1529_5_p4,5,2,1,0,10,9,repeat 8 (3.8% off); mirror left/right at 42 (2.7% off),review
+schoensperger1529_5_p4,5,80,1,0,20,19,repeat 8 (3.8% off); mirror left/right at 42 (2.7% off),review
+schoensperger1529_5_p4,6,2,1,0,10,9,repeat 8 (3.8% off); mirror left/right at 42 (2.7% off),review
+schoensperger1529_5_p4,6,79,0,1,20,19,repeat 8 (3.8% off); mirror left/right at 42 (2.7% off),review
+schoensperger1529_5_p4,6,80,1,0,20,19,repeat 8 (3.8% off); mirror left/right at 42 (2.7% off),review
+schoensperger1529_5_p4,7,0,0,1,21,20,repeat 8 (3.8% off); mirror left/right at 42 (2.7% off),review
+schoensperger1529_5_p4,7,2,1,0,10,9,repeat 8 (3.8% off); mirror left/right at 42 (2.7% off),review
+schoensperger1529_5_p4,8,1,0,1,21,18,repeat 8 (3.8% off); mirror left/right at 42 (2.7% off),review
+schoensperger1529_5_p4,8,2,1,0,10,9,repeat 8 (3.8% off); mirror left/right at 42 (2.7% off),review
+schoensperger1529_5_p4,8,3,0,1,20,18,repeat 8 (3.8% off); mirror left/right at 42 (2.7% off),review
+schoensperger1529_5_p4,8,80,1,0,20,19,repeat 8 (3.8% off); mirror left/right at 42 (2.7% off),review
+schoensperger1529_5_p4,8,81,0,1,20,18,repeat 8 (3.8% off); mirror left/right at 42 (2.7% off),review
+schoensperger1529_5_p4,9,80,1,0,20,19,repeat 8 (3.8% off); mirror left/right at 42 (2.7% off),review
+schoensperger1529_5_p4,10,1,0,1,21,18,repeat 8 (3.8% off); mirror left/right at 42 (2.7% off),review
+schoensperger1529_5_p4,10,2,1,0,10,9,repeat 8 (3.8% off); mirror left/right at 42 (2.7% off),review
+schoensperger1529_5_p4,10,3,0,1,20,18,repeat 8 (3.8% off); mirror left/right at 42 (2.7% off),review
+schoensperger1529_5_p4,10,80,1,0,20,19,repeat 8 (3.8% off); mirror left/right at 42 (2.7% off),review
+schoensperger1529_5_p4,10,81,0,1,20,18,repeat 8 (3.8% off); mirror left/right at 42 (2.7% off),review
+schoensperger1529_5_p4,11,0,0,1,21,20,repeat 8 (3.8% off); mirror left/right at 42 (2.7% off),review
+schoensperger1529_5_p4,11,2,1,0,10,9,repeat 8 (3.8% off); mirror left/right at 42 (2.7% off),review
+schoensperger1529_5_p4,12,1,0,1,21,18,repeat 8 (3.8% off); mirror left/right at 42 (2.7% off),review
+schoensperger1529_5_p4,12,2,1,0,10,9,repeat 8 (3.8% off); mirror left/right at 42 (2.7% off),review
+schoensperger1529_5_p4,12,3,0,1,20,18,repeat 8 (3.8% off); mirror left/right at 42 (2.7% off),review
+schoensperger1529_5_p4,12,80,1,0,20,19,repeat 8 (3.8% off); mirror left/right at 42 (2.7% off),review
+schoensperger1529_5_p4,12,81,0,1,20,18,repeat 8 (3.8% off); mirror left/right at 42 (2.7% off),review
+schoensperger1529_5_p4,13,80,1,0,20,19,repeat 8 (3.8% off); mirror left/right at 42 (2.7% off),review
+schoensperger1529_5_p4,14,2,1,0,10,9,repeat 8 (3.8% off); mirror left/right at 42 (2.7% off),review
+schoensperger1529_5_p4,14,80,1,0,20,19,repeat 8 (3.8% off); mirror left/right at 42 (2.7% off),review
+schoensperger1529_6_p2,2,69,0,1,4,3,mirror left/right at 62 (5.0% off); mirror top/bottom at 16 (5.0% off),applied
+schoensperger1529_6_p2,2,90,1,0,4,3,mirror left/right at 62 (5.0% off); mirror top/bottom at 16 (5.0% off),applied
+schoensperger1529_6_p2,2,91,1,0,4,3,mirror left/right at 62 (5.0% off); mirror top/bottom at 16 (5.0% off),applied
+schoensperger1529_6_p2,3,90,1,0,4,3,mirror left/right at 62 (5.0% off); mirror top/bottom at 16 (5.0% off),applied
+schoensperger1529_6_p2,3,91,1,0,4,3,mirror left/right at 62 (5.0% off); mirror top/bottom at 16 (5.0% off),applied
+schoensperger1529_6_p2,4,93,0,1,4,3,mirror left/right at 62 (5.0% off); mirror top/bottom at 16 (5.0% off),applied
+schoensperger1529_6_p2,5,93,0,1,4,3,mirror left/right at 62 (5.0% off); mirror top/bottom at 16 (5.0% off),applied
+schoensperger1529_6_p2,6,92,1,0,4,3,mirror left/right at 62 (5.0% off); mirror top/bottom at 16 (5.0% off),applied
+schoensperger1529_6_p2,6,93,0,1,4,3,mirror left/right at 62 (5.0% off); mirror top/bottom at 16 (5.0% off),applied
+schoensperger1529_6_p2,9,39,0,1,4,3,mirror left/right at 62 (5.0% off); mirror top/bottom at 16 (5.0% off),applied
+schoensperger1529_6_p2,11,91,0,1,4,3,mirror left/right at 62 (5.0% off); mirror top/bottom at 16 (5.0% off),applied
+schoensperger1529_6_p2,12,90,0,1,4,3,mirror left/right at 62 (5.0% off); mirror top/bottom at 16 (5.0% off),applied
+schoensperger1529_6_p2,12,91,0,1,4,3,mirror left/right at 62 (5.0% off); mirror top/bottom at 16 (5.0% off),applied
+schoensperger1529_6_p2,21,76,1,0,4,3,mirror left/right at 62 (5.0% off); mirror top/bottom at 16 (5.0% off),applied
+schoensperger1529_6_p2,29,93,1,0,4,3,mirror left/right at 62 (5.0% off); mirror top/bottom at 16 (5.0% off),applied
+schoensperger1529_6_p2,30,93,1,0,4,3,mirror left/right at 62 (5.0% off); mirror top/bottom at 16 (5.0% off),applied
+schoensperger1529_6_p2,31,93,1,0,4,3,mirror left/right at 62 (5.0% off); mirror top/bottom at 16 (5.0% off),applied
+schoensperger1529_10_p1,18,9,1,0,4,3,mirror left/right at 41 (2.1% off); mirror top/bottom at 36 (2.4% off),applied
+schoensperger1529_10_p1,23,58,1,0,4,3,mirror left/right at 41 (2.1% off); mirror top/bottom at 36 (2.4% off),applied
+schoensperger1529_10_p1,31,76,1,0,4,3,mirror left/right at 41 (2.1% off); mirror top/bottom at 36 (2.4% off),applied
+schoensperger1529_10_p1,31,77,1,0,4,3,mirror left/right at 41 (2.1% off); mirror top/bottom at 36 (2.4% off),applied
+schoensperger1529_10_p1,37,77,1,0,4,3,mirror left/right at 41 (2.1% off); mirror top/bottom at 36 (2.4% off),applied
+schoensperger1529_10_p1,39,13,1,0,4,3,mirror left/right at 41 (2.1% off); mirror top/bottom at 36 (2.4% off),applied
+schoensperger1529_10_p1,40,77,1,0,4,3,mirror left/right at 41 (2.1% off); mirror top/bottom at 36 (2.4% off),applied
+schoensperger1529_10_p1,44,77,1,0,4,3,mirror left/right at 41 (2.1% off); mirror top/bottom at 36 (2.4% off),applied
+schoensperger1529_10_p1,46,77,1,0,4,3,mirror left/right at 41 (2.1% off); mirror top/bottom at 36 (2.4% off),applied
+schoensperger1529_10_p1,47,77,1,0,4,3,mirror left/right at 41 (2.1% off); mirror top/bottom at 36 (2.4% off),applied
+schoensperger1529_10_p1,50,77,1,0,4,3,mirror left/right at 41 (2.1% off); mirror top/bottom at 36 (2.4% off),applied
+schoensperger1529_10_p1,52,77,1,0,4,3,mirror left/right at 41 (2.1% off); mirror top/bottom at 36 (2.4% off),applied
+schoensperger1529_10_p1,54,77,1,0,4,3,mirror left/right at 41 (2.1% off); mirror top/bottom at 36 (2.4% off),applied
+schoensperger1529_10_p1,55,77,1,0,4,3,mirror left/right at 41 (2.1% off); mirror top/bottom at 36 (2.4% off),applied
+schoensperger1529_10_p2,18,3,0,1,4,3,mirror left/right at 40 (3.3% off); mirror top/bottom at 38 (3.1% off),applied
+schoensperger1529_10_p2,19,3,0,1,4,3,mirror left/right at 40 (3.3% off); mirror top/bottom at 38 (3.1% off),applied
+schoensperger1529_10_p2,20,41,1,0,4,3,mirror left/right at 40 (3.3% off); mirror top/bottom at 38 (3.1% off),applied
+schoensperger1529_10_p2,23,77,0,1,4,3,mirror left/right at 40 (3.3% off); mirror top/bottom at 38 (3.1% off),applied
+schoensperger1529_10_p2,24,4,0,1,4,3,mirror left/right at 40 (3.3% off); mirror top/bottom at 38 (3.1% off),applied
+schoensperger1529_10_p2,25,77,0,1,4,3,mirror left/right at 40 (3.3% off); mirror top/bottom at 38 (3.1% off),applied
+schoensperger1529_10_p2,29,2,1,0,4,3,mirror left/right at 40 (3.3% off); mirror top/bottom at 38 (3.1% off),applied
+schoensperger1529_10_p2,30,59,1,0,4,3,mirror left/right at 40 (3.3% off); mirror top/bottom at 38 (3.1% off),applied
+schoensperger1529_10_p2,31,58,1,0,4,3,mirror left/right at 40 (3.3% off); mirror top/bottom at 38 (3.1% off),applied
+schoensperger1529_10_p2,31,59,0,1,4,3,mirror left/right at 40 (3.3% off); mirror top/bottom at 38 (3.1% off),applied
+schoensperger1529_10_p2,31,60,1,0,4,3,mirror left/right at 40 (3.3% off); mirror top/bottom at 38 (3.1% off),applied
+schoensperger1529_10_p2,32,57,1,0,4,3,mirror left/right at 40 (3.3% off); mirror top/bottom at 38 (3.1% off),applied
+schoensperger1529_10_p2,32,58,0,1,4,3,mirror left/right at 40 (3.3% off); mirror top/bottom at 38 (3.1% off),applied
+schoensperger1529_10_p2,32,59,1,0,4,3,mirror left/right at 40 (3.3% off); mirror top/bottom at 38 (3.1% off),applied
+schoensperger1529_10_p2,32,60,0,1,4,3,mirror left/right at 40 (3.3% off); mirror top/bottom at 38 (3.1% off),applied
+schoensperger1529_10_p2,32,61,1,0,4,3,mirror left/right at 40 (3.3% off); mirror top/bottom at 38 (3.1% off),applied
+schoensperger1529_10_p2,33,57,0,1,4,3,mirror left/right at 40 (3.3% off); mirror top/bottom at 38 (3.1% off),applied
+schoensperger1529_10_p2,33,58,1,0,4,3,mirror left/right at 40 (3.3% off); mirror top/bottom at 38 (3.1% off),applied
+schoensperger1529_10_p2,33,59,0,1,4,3,mirror left/right at 40 (3.3% off); mirror top/bottom at 38 (3.1% off),applied
+schoensperger1529_10_p2,33,60,1,0,4,3,mirror left/right at 40 (3.3% off); mirror top/bottom at 38 (3.1% off),applied
+schoensperger1529_10_p2,33,61,0,1,4,3,mirror left/right at 40 (3.3% off); mirror top/bottom at 38 (3.1% off),applied
+schoensperger1529_10_p2,34,58,0,1,4,3,mirror left/right at 40 (3.3% off); mirror top/bottom at 38 (3.1% off),applied
+schoensperger1529_10_p2,34,59,1,0,4,3,mirror left/right at 40 (3.3% off); mirror top/bottom at 38 (3.1% off),applied
+schoensperger1529_10_p2,34,60,0,1,4,3,mirror left/right at 40 (3.3% off); mirror top/bottom at 38 (3.1% off),applied
+schoensperger1529_10_p2,35,59,0,1,4,3,mirror left/right at 40 (3.3% off); mirror top/bottom at 38 (3.1% off),applied
+schoensperger1529_10_p2,35,78,1,0,4,3,mirror left/right at 40 (3.3% off); mirror top/bottom at 38 (3.1% off),applied
+schoensperger1529_10_p2,45,77,0,1,4,3,mirror left/right at 40 (3.3% off); mirror top/bottom at 38 (3.1% off),applied
+schoensperger1529_10_p2,46,77,1,0,4,3,mirror left/right at 40 (3.3% off); mirror top/bottom at 38 (3.1% off),applied
+schoensperger1529_10_p2,52,77,1,0,4,3,mirror left/right at 40 (3.3% off); mirror top/bottom at 38 (3.1% off),applied
+schoensperger1529_10_p2,53,2,1,0,4,3,mirror left/right at 40 (3.3% off); mirror top/bottom at 38 (3.1% off),applied
+schoensperger1529_10_p2,55,2,1,0,4,3,mirror left/right at 40 (3.3% off); mirror top/bottom at 38 (3.1% off),applied
+schoensperger1529_10_p2,56,2,1,0,4,3,mirror left/right at 40 (3.3% off); mirror top/bottom at 38 (3.1% off),applied
+schoensperger1529_10_p2,57,2,1,0,4,3,mirror left/right at 40 (3.3% off); mirror top/bottom at 38 (3.1% off),applied
+schoensperger1529_10_p2,58,74,0,1,4,3,mirror left/right at 40 (3.3% off); mirror top/bottom at 38 (3.1% off),applied
+schoensperger1529_10_p2,58,75,1,0,4,3,mirror left/right at 40 (3.3% off); mirror top/bottom at 38 (3.1% off),applied
+schoensperger1529_12_p7,2,26,0,1,8,7,repeat 8 (3.2% off),applied
+schoensperger1529_12_p7,2,27,0,1,8,6,repeat 8 (3.2% off),applied
+schoensperger1529_12_p7,5,0,0,1,11,10,repeat 8 (3.2% off),applied
+schoensperger1529_12_p7,7,0,0,1,11,10,repeat 8 (3.2% off),applied
+schoensperger1529_12_p7,11,5,1,0,10,9,repeat 8 (3.2% off),applied
+schoensperger1529_12_p7,12,0,1,0,11,10,repeat 8 (3.2% off),applied
+schoensperger1529_12_p7,12,1,1,0,11,10,repeat 8 (3.2% off),applied
+schoensperger1529_12_p7,12,61,1,0,3,2,repeat 8 (3.2% off),applied
+schoensperger1529_12_p7,14,0,1,0,11,9,repeat 8 (3.2% off),applied
+schoensperger1529_12_p7,14,3,0,1,11,9,repeat 8 (3.2% off),applied
+schoensperger1529_12_p7,14,8,1,0,10,9,repeat 8 (3.2% off),applied
+schoensperger1529_12_p7,14,9,1,0,10,7,repeat 8 (3.2% off),applied
+schoensperger1529_12_p7,14,33,1,0,7,5,repeat 8 (3.2% off),applied
+schoensperger1529_12_p7,14,57,1,0,4,3,repeat 8 (3.2% off),applied
+schoensperger1529_12_p7,15,0,1,0,11,10,repeat 8 (3.2% off),applied
+schoensperger1529_12_p7,15,1,1,0,11,10,repeat 8 (3.2% off),applied
+schoensperger1529_12_p7,16,0,1,0,11,10,repeat 8 (3.2% off),applied
+schoensperger1529_12_p7,16,1,1,0,11,10,repeat 8 (3.2% off),applied
+schoensperger1529_12_p8,0,67,1,0,42,40,repeat 8 (3.7% off); mirror left/right at 36 (1.5% off); mirror top/bottom at 5 (1.9% off),applied
+schoensperger1529_12_p8,1,0,0,1,22,20,repeat 8 (3.7% off); mirror left/right at 36 (1.5% off); mirror top/bottom at 5 (1.9% off),applied
+schoensperger1529_12_p8,4,52,1,0,20,19,repeat 8 (3.7% off); mirror left/right at 36 (1.5% off); mirror top/bottom at 5 (1.9% off),applied
+schoensperger1529_12_p8,9,0,0,1,22,20,repeat 8 (3.7% off); mirror left/right at 36 (1.5% off); mirror top/bottom at 5 (1.9% off),applied
+schoensperger1529_12_p8,9,36,1,0,20,19,repeat 8 (3.7% off); mirror left/right at 36 (1.5% off); mirror top/bottom at 5 (1.9% off),applied
+schoensperger1529_12_p8,10,2,1,0,42,39,repeat 8 (3.7% off); mirror left/right at 36 (1.5% off); mirror top/bottom at 5 (1.9% off),applied
+schoensperger1529_12_p8,10,35,1,0,42,40,repeat 8 (3.7% off); mirror left/right at 36 (1.5% off); mirror top/bottom at 5 (1.9% off),applied
+schoensperger1529_13_p1,0,0,0,1,12,11,repeat 12 (4.3% off); mirror left/right at 44 (2.0% off),review
+schoensperger1529_13_p1,0,8,0,1,6,5,repeat 12 (4.3% off); mirror left/right at 44 (2.0% off),review
+schoensperger1529_13_p1,0,75,0,1,12,11,repeat 12 (4.3% off); mirror left/right at 44 (2.0% off),review
+schoensperger1529_13_p1,1,4,1,0,11,10,repeat 12 (4.3% off); mirror left/right at 44 (2.0% off),review
+schoensperger1529_13_p1,1,6,1,0,11,10,repeat 12 (4.3% off); mirror left/right at 44 (2.0% off),review
+schoensperger1529_13_p1,1,75,0,1,12,11,repeat 12 (4.3% off); mirror left/right at 44 (2.0% off),review
+schoensperger1529_13_p1,2,1,1,0,13,12,repeat 12 (4.3% off); mirror left/right at 44 (2.0% off),review
+schoensperger1529_13_p1,2,3,1,0,13,12,repeat 12 (4.3% off); mirror left/right at 44 (2.0% off),review
+schoensperger1529_13_p1,3,0,0,1,12,11,repeat 12 (4.3% off); mirror left/right at 44 (2.0% off),review
+schoensperger1529_13_p1,3,1,1,0,13,12,repeat 12 (4.3% off); mirror left/right at 44 (2.0% off),review
+schoensperger1529_13_p1,3,3,1,0,13,12,repeat 12 (4.3% off); mirror left/right at 44 (2.0% off),review
+schoensperger1529_13_p1,4,0,0,1,12,11,repeat 12 (4.3% off); mirror left/right at 44 (2.0% off),review
+schoensperger1529_13_p1,4,75,0,1,12,11,repeat 12 (4.3% off); mirror left/right at 44 (2.0% off),review
+schoensperger1529_13_p1,5,0,0,1,12,11,repeat 12 (4.3% off); mirror left/right at 44 (2.0% off),review
+schoensperger1529_13_p1,5,1,1,0,13,11,repeat 12 (4.3% off); mirror left/right at 44 (2.0% off),review
+schoensperger1529_13_p1,5,3,1,0,13,11,repeat 12 (4.3% off); mirror left/right at 44 (2.0% off),review
+schoensperger1529_13_p1,5,7,1,0,11,10,repeat 12 (4.3% off); mirror left/right at 44 (2.0% off),review
+schoensperger1529_13_p1,5,25,1,0,12,11,repeat 12 (4.3% off); mirror left/right at 44 (2.0% off),review
+schoensperger1529_13_p1,6,4,1,0,11,10,repeat 12 (4.3% off); mirror left/right at 44 (2.0% off),review
+schoensperger1529_13_p1,6,75,0,1,12,11,repeat 12 (4.3% off); mirror left/right at 44 (2.0% off),review
+schoensperger1529_13_p1,7,0,0,1,12,11,repeat 12 (4.3% off); mirror left/right at 44 (2.0% off),review
+schoensperger1529_13_p1,7,5,1,0,11,10,repeat 12 (4.3% off); mirror left/right at 44 (2.0% off),review
+schoensperger1529_13_p1,7,75,0,1,12,11,repeat 12 (4.3% off); mirror left/right at 44 (2.0% off),review
+schoensperger1529_13_p1,8,4,1,0,11,10,repeat 12 (4.3% off); mirror left/right at 44 (2.0% off),review
+schoensperger1529_13_p1,8,75,0,1,12,11,repeat 12 (4.3% off); mirror left/right at 44 (2.0% off),review
+schoensperger1529_13_p1,9,1,1,0,13,12,repeat 12 (4.3% off); mirror left/right at 44 (2.0% off),review
+schoensperger1529_13_p1,9,3,1,0,13,12,repeat 12 (4.3% off); mirror left/right at 44 (2.0% off),review
+schoensperger1529_13_p1,10,1,1,0,13,12,repeat 12 (4.3% off); mirror left/right at 44 (2.0% off),review
+schoensperger1529_13_p1,10,2,1,0,7,6,repeat 12 (4.3% off); mirror left/right at 44 (2.0% off),review
+schoensperger1529_13_p2,0,0,1,0,18,16,repeat 16 (3.2% off); mirror left/right at 42 (1.6% off); mirror top/bottom at 9 (1.7% off),review
+schoensperger1529_13_p2,0,2,1,0,10,8,repeat 16 (3.2% off); mirror left/right at 42 (1.6% off); mirror top/bottom at 9 (1.7% off),review
+schoensperger1529_13_p2,0,74,1,0,10,9,repeat 16 (3.2% off); mirror left/right at 42 (1.6% off); mirror top/bottom at 9 (1.7% off),review
+schoensperger1529_13_p2,1,0,1,0,18,16,repeat 16 (3.2% off); mirror left/right at 42 (1.6% off); mirror top/bottom at 9 (1.7% off),review
+schoensperger1529_13_p2,1,2,1,0,10,9,repeat 16 (3.2% off); mirror left/right at 42 (1.6% off); mirror top/bottom at 9 (1.7% off),review
+schoensperger1529_13_p2,1,3,1,0,18,17,repeat 16 (3.2% off); mirror left/right at 42 (1.6% off); mirror top/bottom at 9 (1.7% off),review
+schoensperger1529_13_p2,2,0,1,0,18,16,repeat 16 (3.2% off); mirror left/right at 42 (1.6% off); mirror top/bottom at 9 (1.7% off),review
+schoensperger1529_13_p2,2,62,1,0,16,15,repeat 16 (3.2% off); mirror left/right at 42 (1.6% off); mirror top/bottom at 9 (1.7% off),review
+schoensperger1529_13_p2,2,75,0,1,20,18,repeat 16 (3.2% off); mirror left/right at 42 (1.6% off); mirror top/bottom at 9 (1.7% off),review
+schoensperger1529_13_p2,3,0,1,0,18,16,repeat 16 (3.2% off); mirror left/right at 42 (1.6% off); mirror top/bottom at 9 (1.7% off),review
+schoensperger1529_13_p2,3,3,1,0,18,17,repeat 16 (3.2% off); mirror left/right at 42 (1.6% off); mirror top/bottom at 9 (1.7% off),review
+schoensperger1529_13_p2,3,73,1,0,20,19,repeat 16 (3.2% off); mirror left/right at 42 (1.6% off); mirror top/bottom at 9 (1.7% off),review
+schoensperger1529_13_p2,4,0,1,0,18,16,repeat 16 (3.2% off); mirror left/right at 42 (1.6% off); mirror top/bottom at 9 (1.7% off),review
+schoensperger1529_13_p2,4,75,0,1,20,18,repeat 16 (3.2% off); mirror left/right at 42 (1.6% off); mirror top/bottom at 9 (1.7% off),review
+schoensperger1529_13_p2,5,0,1,0,18,16,repeat 16 (3.2% off); mirror left/right at 42 (1.6% off); mirror top/bottom at 9 (1.7% off),review
+schoensperger1529_13_p2,6,0,1,0,18,16,repeat 16 (3.2% off); mirror left/right at 42 (1.6% off); mirror top/bottom at 9 (1.7% off),review
+schoensperger1529_13_p2,6,1,0,1,18,15,repeat 16 (3.2% off); mirror left/right at 42 (1.6% off); mirror top/bottom at 9 (1.7% off),review
+schoensperger1529_13_p2,8,0,1,0,18,16,repeat 16 (3.2% off); mirror left/right at 42 (1.6% off); mirror top/bottom at 9 (1.7% off),review
+schoensperger1529_13_p2,8,2,1,0,10,9,repeat 16 (3.2% off); mirror left/right at 42 (1.6% off); mirror top/bottom at 9 (1.7% off),review
+schoensperger1529_13_p2,9,0,1,0,9,8,repeat 16 (3.2% off); mirror left/right at 42 (1.6% off); mirror top/bottom at 9 (1.7% off),review
+schoensperger1529_13_p2,9,1,1,0,9,8,repeat 16 (3.2% off); mirror left/right at 42 (1.6% off); mirror top/bottom at 9 (1.7% off),review
+schoensperger1529_13_p2,10,0,1,0,18,16,repeat 16 (3.2% off); mirror left/right at 42 (1.6% off); mirror top/bottom at 9 (1.7% off),review
+schoensperger1529_13_p2,12,0,1,0,18,16,repeat 16 (3.2% off); mirror left/right at 42 (1.6% off); mirror top/bottom at 9 (1.7% off),review
+schoensperger1529_13_p2,12,1,0,1,18,15,repeat 16 (3.2% off); mirror left/right at 42 (1.6% off); mirror top/bottom at 9 (1.7% off),review
+schoensperger1529_13_p2,12,65,0,1,16,15,repeat 16 (3.2% off); mirror left/right at 42 (1.6% off); mirror top/bottom at 9 (1.7% off),review
+schoensperger1529_13_p2,13,0,1,0,18,16,repeat 16 (3.2% off); mirror left/right at 42 (1.6% off); mirror top/bottom at 9 (1.7% off),review
+schoensperger1529_13_p2,14,0,1,0,18,16,repeat 16 (3.2% off); mirror left/right at 42 (1.6% off); mirror top/bottom at 9 (1.7% off),review
+schoensperger1529_13_p2,14,67,1,0,16,15,repeat 16 (3.2% off); mirror left/right at 42 (1.6% off); mirror top/bottom at 9 (1.7% off),review
+schoensperger1529_13_p2,14,75,0,1,20,18,repeat 16 (3.2% off); mirror left/right at 42 (1.6% off); mirror top/bottom at 9 (1.7% off),review
+schoensperger1529_13_p2,15,0,1,0,18,16,repeat 16 (3.2% off); mirror left/right at 42 (1.6% off); mirror top/bottom at 9 (1.7% off),review
+schoensperger1529_13_p2,16,0,1,0,18,16,repeat 16 (3.2% off); mirror left/right at 42 (1.6% off); mirror top/bottom at 9 (1.7% off),review
+schoensperger1529_13_p2,16,75,0,1,20,18,repeat 16 (3.2% off); mirror left/right at 42 (1.6% off); mirror top/bottom at 9 (1.7% off),review
+schoensperger1529_13_p2,17,0,1,0,18,16,repeat 16 (3.2% off); mirror left/right at 42 (1.6% off); mirror top/bottom at 9 (1.7% off),review
+schoensperger1529_13_p2,18,0,1,0,18,16,repeat 16 (3.2% off); mirror left/right at 42 (1.6% off); mirror top/bottom at 9 (1.7% off),review
+schoensperger1529_13_p2,18,4,1,0,18,17,repeat 16 (3.2% off); mirror left/right at 42 (1.6% off); mirror top/bottom at 9 (1.7% off),review
+schoensperger1529_13_p2,18,50,1,0,8,7,repeat 16 (3.2% off); mirror left/right at 42 (1.6% off); mirror top/bottom at 9 (1.7% off),review
+schoensperger1529_13_p4,2,0,0,1,4,3,repeat 24 (2.1% off),applied
+schoensperger1529_13_p4,4,0,0,1,4,3,repeat 24 (2.1% off),applied
+schoensperger1529_13_p4,8,0,0,1,4,3,repeat 24 (2.1% off),applied
+schoensperger1529_13_p4,9,0,0,1,4,3,repeat 24 (2.1% off),applied
+schoensperger1529_13_p4,10,0,0,1,4,3,repeat 24 (2.1% off),applied
+schoensperger1529_13_p4,12,0,0,1,4,3,repeat 24 (2.1% off),applied
+schoensperger1529_13_p4,13,0,0,1,4,3,repeat 24 (2.1% off),applied
+schoensperger1529_13_p4,14,0,0,1,4,3,repeat 24 (2.1% off),applied
+schoensperger1529_13_p4,15,2,1,0,4,3,repeat 24 (2.1% off),applied
+schoensperger1529_24_p2,2,56,0,1,4,3,mirror left/right at 40 (4.0% off); mirror top/bottom at 31 (5.0% off),applied
+schoensperger1529_24_p2,3,69,0,1,4,3,mirror left/right at 40 (4.0% off); mirror top/bottom at 31 (5.0% off),applied
+schoensperger1529_24_p2,4,69,0,1,4,3,mirror left/right at 40 (4.0% off); mirror top/bottom at 31 (5.0% off),applied
+schoensperger1529_24_p2,6,67,0,1,4,3,mirror left/right at 40 (4.0% off); mirror top/bottom at 31 (5.0% off),applied
+schoensperger1529_24_p2,22,23,1,0,4,3,mirror left/right at 40 (4.0% off); mirror top/bottom at 31 (5.0% off),applied
+schoensperger1529_24_p2,29,63,0,1,4,3,mirror left/right at 40 (4.0% off); mirror top/bottom at 31 (5.0% off),applied
+schoensperger1529_24_p2,34,63,0,1,4,3,mirror left/right at 40 (4.0% off); mirror top/bottom at 31 (5.0% off),applied
+schoensperger1529_24_p2,39,66,0,1,4,3,mirror left/right at 40 (4.0% off); mirror top/bottom at 31 (5.0% off),applied
+schoensperger1529_24_p2,39,69,0,1,4,3,mirror left/right at 40 (4.0% off); mirror top/bottom at 31 (5.0% off),applied
+schoensperger1529_24_p2,39,70,0,1,4,3,mirror left/right at 40 (4.0% off); mirror top/bottom at 31 (5.0% off),applied
+schoensperger1529_24_p2,44,73,0,1,4,3,mirror left/right at 40 (4.0% off); mirror top/bottom at 31 (5.0% off),applied
+schoensperger1529_24_p2,45,65,0,1,4,3,mirror left/right at 40 (4.0% off); mirror top/bottom at 31 (5.0% off),applied
+schoensperger1529_24_p2,47,68,1,0,4,3,mirror left/right at 40 (4.0% off); mirror top/bottom at 31 (5.0% off),applied
+schoensperger1529_24_p2,54,23,1,0,4,3,mirror left/right at 40 (4.0% off); mirror top/bottom at 31 (5.0% off),applied
+schoensperger1529_24_p2,58,22,0,1,4,3,mirror left/right at 40 (4.0% off); mirror top/bottom at 31 (5.0% off),applied
+schoensperger1529_24_p2,60,20,0,1,4,3,mirror left/right at 40 (4.0% off); mirror top/bottom at 31 (5.0% off),applied
+schoensperger1529_24_p2,60,23,1,0,4,3,mirror left/right at 40 (4.0% off); mirror top/bottom at 31 (5.0% off),applied
+schoensperger1529_24_p2,61,21,0,1,4,3,mirror left/right at 40 (4.0% off); mirror top/bottom at 31 (5.0% off),applied
+schoensperger1529_24_p2,61,22,1,0,4,3,mirror left/right at 40 (4.0% off); mirror top/bottom at 31 (5.0% off),applied
+schoensperger1529_24_p2,61,26,0,1,4,3,mirror left/right at 40 (4.0% off); mirror top/bottom at 31 (5.0% off),applied
+schoensperger1529_24_p2,62,22,1,0,4,3,mirror left/right at 40 (4.0% off); mirror top/bottom at 31 (5.0% off),applied
+schoensperger1529_24_p2,62,54,1,0,4,3,mirror left/right at 40 (4.0% off); mirror top/bottom at 31 (5.0% off),applied
+schoensperger1529_24_p2,62,59,1,0,4,3,mirror left/right at 40 (4.0% off); mirror top/bottom at 31 (5.0% off),applied
+schoensperger1529_24_p2,62,80,1,0,4,3,mirror left/right at 40 (4.0% off); mirror top/bottom at 31 (5.0% off),applied
+schoensperger1529_33_p2,2,0,0,1,6,5,repeat 30 (3.1% off); mirror left/right at 37 (0.7% off); mirror top/bottom at 30 (2.2% off),applied
+schoensperger1529_33_p2,8,0,0,1,6,5,repeat 30 (3.1% off); mirror left/right at 37 (0.7% off); mirror top/bottom at 30 (2.2% off),applied
+schoensperger1529_33_p2,14,0,0,1,6,5,repeat 30 (3.1% off); mirror left/right at 37 (0.7% off); mirror top/bottom at 30 (2.2% off),applied
+schoensperger1529_33_p2,16,0,0,1,6,5,repeat 30 (3.1% off); mirror left/right at 37 (0.7% off); mirror top/bottom at 30 (2.2% off),applied
+schoensperger1529_33_p2,20,22,1,0,6,4,repeat 30 (3.1% off); mirror left/right at 37 (0.7% off); mirror top/bottom at 30 (2.2% off),applied
+schoensperger1529_33_p2,20,52,1,0,6,4,repeat 30 (3.1% off); mirror left/right at 37 (0.7% off); mirror top/bottom at 30 (2.2% off),applied
+schoensperger1529_33_p2,21,22,1,0,6,4,repeat 30 (3.1% off); mirror left/right at 37 (0.7% off); mirror top/bottom at 30 (2.2% off),applied
+schoensperger1529_33_p2,21,52,1,0,6,4,repeat 30 (3.1% off); mirror left/right at 37 (0.7% off); mirror top/bottom at 30 (2.2% off),applied
+schoensperger1529_33_p2,22,0,0,1,12,10,repeat 30 (3.1% off); mirror left/right at 37 (0.7% off); mirror top/bottom at 30 (2.2% off),applied
+schoensperger1529_33_p2,22,22,1,0,6,4,repeat 30 (3.1% off); mirror left/right at 37 (0.7% off); mirror top/bottom at 30 (2.2% off),applied
+schoensperger1529_33_p2,22,52,1,0,6,4,repeat 30 (3.1% off); mirror left/right at 37 (0.7% off); mirror top/bottom at 30 (2.2% off),applied
+schoensperger1529_33_p2,24,0,1,0,12,11,repeat 30 (3.1% off); mirror left/right at 37 (0.7% off); mirror top/bottom at 30 (2.2% off),applied
+schoensperger1529_33_p2,25,0,1,0,12,11,repeat 30 (3.1% off); mirror left/right at 37 (0.7% off); mirror top/bottom at 30 (2.2% off),applied
+schoensperger1529_33_p2,28,0,0,1,12,10,repeat 30 (3.1% off); mirror left/right at 37 (0.7% off); mirror top/bottom at 30 (2.2% off),applied
+schoensperger1529_33_p2,30,0,0,1,6,5,repeat 30 (3.1% off); mirror left/right at 37 (0.7% off); mirror top/bottom at 30 (2.2% off),applied
+schoensperger1529_33_p2,32,0,0,1,12,10,repeat 30 (3.1% off); mirror left/right at 37 (0.7% off); mirror top/bottom at 30 (2.2% off),applied
+schoensperger1529_33_p2,38,0,0,1,12,10,repeat 30 (3.1% off); mirror left/right at 37 (0.7% off); mirror top/bottom at 30 (2.2% off),applied
